@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1 class="display-4">Welcome to Web Server with API</h1>
+    <p class="lead">This is a simple web server with REST API functionality.</p>
+    <hr class="my-4">
+    <p>Use the navigation above to explore users or register new accounts.</p>
+    <a class="btn btn-primary btn-lg" href="{{ url_for('users') }}" role="button">View Users</a>
+</div>
+{% endblock %}
